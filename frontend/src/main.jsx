@@ -1,11 +1,11 @@
-import { StrictMode } from 'react'
+import React, { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import App from './App.jsx'
 
-const rootElement = document.getElementById('root')
+const root = document.getElementById('root')
 
-if (rootElement) {
-  createRoot(rootElement).render(
+if (root) {
+  createRoot(root).render(
     <StrictMode>
       <App />
     </StrictMode>
